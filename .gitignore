@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
